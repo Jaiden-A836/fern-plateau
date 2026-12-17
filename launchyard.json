@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Fern Plateau",
+    "slug": "fern-plateau",
+    "genre": "platformer",
+    "seed": 367236360,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "swooping_bats",
+        "name": "Swooping Bats",
+        "desc": "Flying enemies that bob through the air"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "classic_jump",
+        "name": "Classic Jump",
+        "desc": "A fixed arc, like the old console platformers"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "coin_rush",
+        "name": "Coin Rush",
+        "desc": "Take every coin to reveal the exit",
+        "extra": {
+          "controls": "Left and Right to run, Up or W to jump. Hold a direction while jumping to leap forward.",
+          "intro": "Take every coin to make the exit flag appear, then run for it."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "pixel",
+        "name": "Pixel Art",
+        "desc": "Hard-edged blocks like an old console",
+        "extra": {
+          "font": "\"Courier New\", Courier, monospace",
+          "frame": "solid",
+          "radius": "0px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "solar_pop",
+        "name": "Solar Pop",
+        "desc": "Sunny yellow on dark olive, bright triangle-wave sound",
+        "extra": {
+          "accent": "#FACC15",
+          "bg": "#1C1905",
+          "danger": "#F97316",
+          "root": "164.81",
+          "scale": "0, 2, 4, 5, 7, 9, 11",
+          "tempo": "144",
+          "text": "#FFF7D1",
+          "wave": "Triangle"
+        }
+      }
+    },
+    "params": {
+      "hazards": 1,
+      "height": 15,
+      "hue_shift": -19,
+      "targets": 7,
+      "tick_ms": 101,
+      "tone_shift": 1,
+      "turn_limit": 702,
+      "width": 35
+    },
+    "description": "Fern Plateau is a platformer with Classic Jump movement, Swooping Bats as hazards and Coin Rush rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "c3418bee97d1cd8a3e0d410abd2e56b0a966da91ba619587af5ccfe0aaff4c1f",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
